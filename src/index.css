@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Tibetan", "Microsoft Himalaya", ui-sans-serif, system-ui, sans-serif;
+  --color-monastery-red: #8B0000;
+  --color-monastery-gold: #FFD700;
+  --color-parchment: #FDF5E6;
+}
+
+@layer base {
+  body {
+    @apply bg-parchment text-slate-900;
+  }
+}
+
+.markdown-body {
+  @apply text-lg leading-relaxed space-y-4;
+}
+
+.markdown-body h1, .markdown-body h2, .markdown-body h3 {
+  @apply font-bold text-monastery-red mt-6 mb-2;
+}
+
+.markdown-body ul {
+  @apply list-disc list-inside space-y-2;
+}
+
+.markdown-body blockquote {
+  @apply border-l-4 border-monastery-red pl-4 italic text-slate-700;
+}
